@@ -21,7 +21,7 @@ nav .logo {
     display: inline-block;
     font-weight: 800;
     text-decoration: none;
-    font-size: 40px;
+    font-size: 31px;
     color: transparent;
 
     background: linear-gradient(
@@ -88,6 +88,57 @@ ul .icones:hover {
     transform: translateY(-6px) rotate(8deg) scale(1.2);
     filter: drop-shadow(0 5px 8px #7c3aed80);
 }
+
+footer i {
+    font-size: 2rem !important;
+    transition: all 0.5s ease;
+
+}
+
+footer i::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #ff3c78, #7c3aed);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+footer i:hover {
+    background-position: 0 0;
+    transform: translateY(-5px) scale(1.05);
+    filter: drop-shadow(0 5px 12px #7c3aed66);
+}
+
+footer .footer-pages {
+    position: relative;
+    display: inline-block;
+    font-weight: 800;
+    text-decoration: none;
+    font-size: 21px;
+    color: transparent;
+
+    background: linear-gradient(90deg,
+            #ff3c78,
+            #7c3aed,
+            #2563eb);
+
+    background-size: 200% 100%;
+    background-position: 100% 0;
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+}
+footer .footer-pages ul li a:hover {
+ background-position: 0 0;
+    transform: translateY(-5px) scale(1.05);
+    filter: drop-shadow(0 5px 12px #7c3aed66);
+}
+
 /* @media (max-width : 1550px) {
   
 }

@@ -19,23 +19,16 @@ function displayProduct (data) {
             </div>
 
 `
-
-    })
+ })
 }
-
-
 function getProduct() {
     fetch('https://dummyjson.com/products')
         .then(res => res.json())
         .then((data) => {
             displayProduct(data)
         });
-
-
 }
 getProduct()
-
-
 function getProductId (id) {
     localStorage.setItem ("productId" , JSON.stringify(id) )
 

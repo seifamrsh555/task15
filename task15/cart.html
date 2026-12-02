@@ -1,72 +1,66 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Single Product</title>
+    <title>Product Page</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./cart.css">
 </head>
 
 <body class="bg-light">
 
-    <div class="container py-5">
+    <nav class=" bg-b py-4 w-100 ">
+          <div class="container d-flex align-items-center justify-content-between ">
+              <a class="logo" href="./index.html">Shopify</a>
+            <ul class="list-unstyled d-flex align-items-center mb-0  ">
+                <li>
+                    <a class="icones  " href="./cart.html"><svg xmlns="http://www.w3.org/2000/svg" width="1.7em"
+                            height="1.7em" viewBox="0 0 24 24">
+                            <path d="M0 0h24v24H0z" fill="none" />
+                            <g fill="none">
+                                <path fill="currentColor"
+                                    d="M21.03 13.6c1.27-3.32 1.9-4.98 1.22-6.2a3 3 0 0 0-.28-.42c-.89-1.1-2.66-1.12-6.21-1.18l-5.08-.08c-3.08-.04-4.62-.07-5.52.85l-.25.3c-.78 1.03-.52 2.55-.01 5.59c.37 2.2.55 3.31 1.29 4q.1.11.24.2c.8.62 1.92.62 4.16.62h5.08c1.82 0 2.73 0 3.45-.44l.26-.18c.67-.52 1-1.37 1.65-3.07"
+                                    opacity=".2" />
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5"
+                                    d="m4.96 12.09l-.84-6.14h11.26c3.52 0 5.28 0 6.17 1.05a3 3 0 0 1 .37.54c.65 1.21.01 2.85-1.26 6.13c-.64 1.64-.96 2.46-1.6 2.97q-.16.12-.33.22c-.71.42-1.59.42-3.35.42H10.9c-2.5 0-3.74 0-4.59-.74s-1.02-1.98-1.35-4.45" />
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5" d="M4.6 9.25L3.94 4.9a2.45 2.45 0 0 0-2.42-2.1" />
+                                <circle cx="8.25" cy="19.11" r="1.83" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="1.5" transform="rotate(90 8.25 19.1)" />
+                                <circle cx="17.27" cy="19.11" r="1.83" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="1.5" transform="rotate(90 17.27 19.1)" />
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5" d="M10.08 11.61h5.6m-2.8 2.81v-5.6" />
+                            </g>
+                        </svg>
+                    </a>
+                    
+              
+             
+            </ul>
+          </div>
 
-        <div class="row align-items-center bg-white rounded-4 shadow-sm p-4 g-5">
+        </nav>
 
-            <div class="col-md-6">
-                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900"
-                    class="img-fluid rounded-3"
-                    alt="Nike Shoes">
-            </div>
+    <section class="container py-5">
 
-            <div class="col-md-6">
+      
 
-                <span class="badge bg-danger mb-3">New Product</span>
+    </section>
 
-                <h1 class="fw-bold">Nike Air Max</h1>
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">© 2026 Shopify. All Rights Reserved.</p>
+    </footer>
+    <script src="./cart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-                <p class="text-secondary">
-                    Premium Nike Air Max shoes designed for everyday
-                    comfort and outstanding performance.
-                </p>
-
-                <h2 class="fw-bold text-dark my-4">$120.00</h2>
-
-                <div class="mb-4">
-                    <h6 class="fw-bold">Product Details</h6>
-                    <ul class="text-secondary">
-                        <li>Premium quality materials</li>
-                        <li>Comfortable design</li>
-                        <li>Lightweight construction</li>
-                        <li>Available in multiple sizes</li>
-                    </ul>
-                </div>
-
-                <div class="mb-4">
-                    <label class="form-label fw-bold">Select Size</label>
-                    <select class="form-select w-50">
-                        <option>Select Size</option>
-                        <option>40</option>
-                        <option>41</option>
-                        <option>42</option>
-                        <option>43</option>
-                        <option>44</option>
-                    </select>
-                </div>
-
-                <button class="btn btn-dark btn-lg w-100">
-                    Buy Now
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-    <script src="./cart.js" > </script>
 </body>
 </html>
+
 
